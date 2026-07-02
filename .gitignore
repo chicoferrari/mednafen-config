@@ -1,0 +1,29 @@
+# Config real da maquina (contem GUIDs/IDs de joystick e paths)
+mednafen.cfg
+
+# BIOS / firmware proprietario (Sony) — NUNCA versionar
+firmware/
+*.bin
+*.BIN
+
+# Saves, savestates, memcards, snaps
+sav/
+mcs/
+mcr/
+*.mc*
+*.ncq
+*.sav
+mednafen-*.txt
+snaps/
+pgconfig/
+
+# Backups gerados pelos scripts
+*.bak
+*.bak.*
+*.tmp
+
+# Lixo de SO / editor
+.DS_Store
+*~
+.idea/
+.vscode/
